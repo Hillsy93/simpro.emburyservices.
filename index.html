@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embury Services: Opportunity Review</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /*
+         * The .slide class hides all slide elements by default.
+         * The .active class is added via JavaScript to show the current slide.
+         * The animation has been removed to ensure stability in all preview environments.
+        */
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: block;
+        }
+        .logo-container {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #1e40af; /* Simpro Blue */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-4xl aspect-[16/9] bg-white rounded-xl shadow-2xl overflow-hidden relative flex flex-col">
+
+        <!-- Logo -->
+        <div class="logo-container">
+            <svg class="w-8 h-8 text-blue-800" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
+            </svg>
+            <span class="logo-text">Simpro</span>
+        </div>
+
+        <!-- Slides Container -->
+        <div id="slides-container" class="flex-grow">
+            <!-- Slide 1: Title -->
+            <div class="slide active p-12 md:p-16 h-full flex flex-col justify-center items-center text-center bg-blue-900 text-white">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Embury Services: Opportunity Review</h1>
+                <p class="text-xl md:text-2xl text-blue-200 mb-8">Transforming Chaos into Control</p>
+                <div class="text-left text-lg bg-black bg-opacity-20 p-4 rounded-lg">
+                    <p><span class="font-semibold">Key Challenge:</span> Disconnected systems are causing significant manual work and a lack of cost visibility.</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: The Core Problem -->
+            <div class="slide p-12 md:p-16 h-full flex flex-col justify-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">The Core Problem: A "Bit of Everything Everywhere"</h2>
+                <p class="text-lg md:text-xl text-gray-600 leading-relaxed">
+                    Embury Services is struggling with a highly fragmented workflow. Critical business information is scattered across multiple disconnected apps and manual spreadsheets, leading to major inefficiencies, lost time, and an inability to track project profitability accurately.
+                </p>
+            </div>
+
+            <!-- Slide 3: Key Pain Points -->
+            <div class="slide p-12 md:p-16 h-full flex flex-col justify-center bg-gray-50">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Where They Are Hurting</h2>
+                <ul class="space-y-4 text-lg md:text-xl text-gray-700">
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Scattered Information:</span> Project data, client communications, and documents are lost across emails and Google Drive.</div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Manual Processes:</span> Staff are spending hours on "very manual and time-consuming" tasks like building quotes and tracking jobs.</div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">No Cost Transparency:</span> They cannot easily track actual costs against project estimates, making it "complicated to get into the nitty-gritty" with clients.</div>
+                    </li>
+                     <li class="flex items-start">
+                        <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Field Inefficiency:</span> The CEO has to call the office from job sites just to get access to basic project plans.</div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Slide 4: Current Tech Stack -->
+            <div class="slide p-12 md:p-16 h-full flex flex-col justify-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Current "Tech" Stack: A Disconnected Environment</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Job Tracking:</span><br>Manual Spreadsheet</div>
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Scheduling:</span><br>Jobber & Connecteam</div>
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Quoting/Invoicing:</span><br>Xero</div>
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Estimations:</span><br>Esti-mate & Manual</div>
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Document Storage:</span><br>Google Drive</div>
+                    <div class="bg-gray-100 p-4 rounded-lg"><span class="font-semibold">Communications:</span><br>Email & Phone</div>
+                </div>
+            </div>
+
+            <!-- Slide 5: The Simpro Solution -->
+            <div class="slide p-12 md:p-16 h-full flex flex-col justify-center bg-gray-50">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">The Simpro Solution: How We Solve Their Pains</h2>
+                <ul class="space-y-4 text-lg md:text-xl text-gray-700">
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Centralised Hub:</span> Replaces their fragmented collection of apps, spreadsheets, and scattered documents.</div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">End-to-End Project Management:</span> Provides clear visibility on complex projects, tracking costs against each specific phase.</div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Efficient Quoting:</span> Reduces quoting time from days to hours with supplier catalogues and pre-built templates.</div>
+                    </li>
+                     <li class="flex items-start">
+                        <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div><span class="font-semibold">Real-Time Field Access:</span> The mobile app gives the entire team instant access to all job documents and plans.</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Slide 6: Before vs After -->
+            <div class="slide p-12 md:p-16 h-full flex flex-col justify-center text-center">
+                 <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">From Chaos to Control</h2>
+                 <div class="flex justify-around items-center">
+                    <div class="w-2/5">
+                        <h3 class="text-2xl font-semibold text-red-600 mb-2">Before Simpro</h3>
+                        <p class="text-gray-600">Manual data entry, scattered documents, no cost control, and wasted time.</p>
+                    </div>
+                    <div class="text-4xl text-gray-300">→</div>
+                     <div class="w-2/5">
+                        <h3 class="text-2xl font-semibold text-green-600 mb-2">After Simpro</h3>
+                        <p class="text-gray-600">A single source of truth, automated workflows, full profitability insight, and an efficient team.</p>
+                    </div>
+                 </div>
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+        <div class="absolute bottom-0 left-0 right-0 p-4 flex justify-between items-center bg-white border-t">
+            <div id="slide-counter" class="text-sm text-gray-500"></div>
+            <div class="flex space-x-2">
+                <button id="prev-btn" class="px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 disabled:opacity-50 disabled:cursor-not-allowed">
+                    Prev
+                </button>
+                <button id="next-btn" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">
+                    Next
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript for slide navigation
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const slideCounter = document.getElementById('slide-counter');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            // Hide all slides
+            slides.forEach((slide) => {
+                slide.classList.remove('active');
+            });
+            // Show the target slide
+            slides[index].classList.add('active');
+            
+            // Update slide counter
+            slideCounter.textContent = `Slide ${index + 1} of ${slides.length}`;
+
+            // Update button states
+            prevBtn.disabled = index === 0;
+            nextBtn.disabled = index === slides.length - 1;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        // Initialize the first slide when the script runs
+        showSlide(currentSlide);
+    </script>
+</body>
+</html>
